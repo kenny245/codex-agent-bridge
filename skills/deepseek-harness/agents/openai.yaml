@@ -1,0 +1,4 @@
+interface:
+  display_name: "DeepSeek Harness"
+  short_description: "Send a self-contained text task to DeepSeek Harness"
+  default_prompt: "Use $deepseek-harness to extract the dates from this public text."

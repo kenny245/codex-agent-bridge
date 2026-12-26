@@ -1,0 +1,35 @@
+# Use the account already signed in to DeepSeek Harness.
+- id: agent-default-model
+  name: "@deepseek-ai/dsh-agent-default-model"
+  config:
+    provider: deepseek-account
+    model: deepseek-flash
+- id: credentials
+  name: "@deepseek-ai/dsh-credentials-local"
+  disabled: false
+- id: deepseek-account
+  name: "@deepseek-ai/dsh-deepseek-account"
+  disabled: false
+- id: authorization
+  name: "@deepseek-ai/dsh-authorization"
+  disabled: false
+
+# Keep the installed profile unchanged. Omit project context and tools for text-only jobs.
+- { id: agent-instructions, disabled: true }
+- { id: working-directory-context, disabled: true }
+- { id: skill-filesystem, disabled: true }
+- { id: upstream-skills, disabled: true }
+- { id: tool-skill, disabled: true }
+- { id: tool-bash, disabled: true }
+- { id: tool-pwsh, disabled: true }
+- { id: tool-jobs, disabled: true }
+- { id: tool-fs, disabled: true }
+- { id: tool-fs-search, disabled: true }
+- { id: tool-web, disabled: true }
+- { id: tool-workflow, disabled: true }
+- { id: tool-agent-team, disabled: true }
+- { id: tool-subagent, disabled: true }
+- { id: tool-subagent-fork, disabled: true }
+- { id: tool-subagent-control, disabled: true }
+- { id: tool-goal, disabled: true }
+- { id: tool-todo, disabled: true }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Antigravity"
+  short_description: "Review, implement and test code with an available model"
+  default_prompt: "Use $antigravity to review this module and verify the findings."
